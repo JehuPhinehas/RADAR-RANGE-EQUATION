@@ -66,7 +66,8 @@ xgrid();
 ### Output Waveform:
 
 ### R vs Pr(dB) & R vs Pt(dB)::
-![Uploading image.png…]()
+<img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/25559ab6-cf7f-4302-94a8-061e1616a130" />
+
 
 
 

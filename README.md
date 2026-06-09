@@ -32,8 +32,7 @@ The Radar Range Equation is a fundamental formula used in radar system design to
 
 ### Program:
 
-```
-clc;
+```clc;
 clear;
 close;
 Gt = 100;
@@ -59,19 +58,19 @@ xlabel("Range (km)");
 ylabel("Pt (dBW)");
 title("Required Transmit Power (Pt) vs Range");
 xgrid();
-
 ```
 
 
 ### Output Waveform:
 
 ### R vs Pr(dB) & R vs Pt(dB)::
-<img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/25559ab6-cf7f-4302-94a8-061e1616a130" />
 
-
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/1cd8c46b-3a17-4f29-90bf-fc163a1f07e8" />
 
 
 ### Manual Calculation:
+
+<img width="901" height="1600" alt="WhatsApp Image 2026-06-03 at 4 01 27 PM" src="https://github.com/user-attachments/assets/f5102dec-2803-4e10-9c16-511e081066f1" />
 
 
 ---
